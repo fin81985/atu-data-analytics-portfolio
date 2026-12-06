@@ -10,16 +10,13 @@ This portfolio brings together my projects from the taught modules of the H.Dip.
 
 | Semester | Module | Project | Key topics |
 |---|---|---|---|
-| 1 · Jan | Programming and Scripting | [Iris Dataset Analysis](https://github.com/fin81985/pands-project) | Data analysis, regression, visualization |
-| 1 · Jan | Programming and Scripting | [Weekly Tasks](https://github.com/fin81985/pands-weekly-tasks) | Python fundamentals, file handling, numerical methods |
+| 1 · Jan | **Programming and Scripting** | [Iris Dataset Analysis](https://github.com/fin81985/pands-project)<br>[Weekly Tasks](https://github.com/fin81985/pands-weekly-tasks) | Data analysis, regression, visualization<br>Python fundamentals, file handling, numerical methods |
 | 1 · Jan | Principles of Data Analytics | [Iris Dataset Analysis](https://github.com/fin81985/principles_of_data_analytics) | Distributions, correlations, regression |
-| 2 · Sept | Programming for Data Analytics | [Wind Energy Project](https://github.com/fin81985/PFDA-Project) | Met Éireann data, cleaning, trends |
-| 2 · Sept | Programming for Data Analytics | [PFDA Assignments](https://github.com/fin81985/PFDA-Assignments) | Data wrangling, demographics, weather |
+| 2 · Sept | **Programming for Data Analytics** | [Wind Energy Project](https://github.com/fin81985/PFDA-Project)<br>[PFDA Assignments](https://github.com/fin81985/PFDA-Assignments) | Met Éireann data, cleaning, trends<br>Data wrangling, demographics, weather |
 | 2 · Sept | Computer Infrastructure | [FAANG Stock Data Analysis](https://github.com/fin81985/computer-infrastructure) | Python automation, data pipelines, GitHub Actions |
 | 2 · Sept | Applied Statistics | [Statistics for Data Analytics](https://github.com/fin81985/applied-statistics) | Simulation, hypothesis testing, ANOVA |
 | 3 · Jan | Applied Databases | [Conference Management System](https://github.com/fin81985/applied-databases-project) | Python, MySQL, Neo4j |
-| 3 · Jan | Web Services and Applications | [Expense Tracker](https://github.com/fin81985/WSAA-project) | Flask, REST API, SQLite, JavaScript |
-| 3 · Jan | Web Services and Applications | [WSAA Coursework](https://github.com/fin81985/WSAA-coursework) | Web APIs, JSON, GitHub API |
+| 3 · Jan | **Web Services and Applications** | [Expense Tracker](https://github.com/fin81985/WSAA-project)<br>[WSAA Coursework](https://github.com/fin81985/WSAA-coursework) | Flask, REST API, SQLite, JavaScript<br>Web APIs, JSON, GitHub API |
 | 4 · Sept | Machine Learning | *In progress* | Project link to be added when complete |
 
 ## Project highlights
