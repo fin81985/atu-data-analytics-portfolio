@@ -1,68 +1,83 @@
-# ATU H.Dip. in Data Analytics – Project Portfolio
+# ATU H.Dip. in Data Analytics
+## Project Portfolio
 
-**Author:** Finian Doonan (G00472978)  
-**Programme:** Higher Diploma in Science in Data Analytics, Atlantic Technological University
+**Finian Doonan** · G00472978  
+Higher Diploma in Science in Data Analytics · Atlantic Technological University
 
-A portfolio of my academic and technical projects across the taught modules of the H.Dip. in Data Analytics. The Machine Learning project is currently in progress.
+This portfolio brings together my projects from the taught modules of the H.Dip. in Data Analytics. My Machine Learning project is currently in progress.
 
-## Module Repository Index
+## Projects by module
 
-| Semester | Module | Repository / Project | Focus |
-| :--- | :--- | :--- | :--- |
-| 1 (Jan) | Programming and Scripting | [Project 2025 – Iris Dataset Analysis](https://github.com/fin81985/pands-project) | Iris data analysis, summary statistics, regression, and visualizations |
-| 1 (Jan) | Programming and Scripting | [pands-weekly-tasks 2025](https://github.com/fin81985/pands-weekly-tasks) | Python scripts covering control flow, strings, file I/O, numerical methods, and plotting |
-| 1 (Jan) | Principles of Data Analytics | [Iris Dataset Analysis](https://github.com/fin81985/principles_of_data_analytics) | Data inspection, distributions, correlations, linear regression, and pair plots |
-| 2 (Sept) | Programming for Data Analytics | [PFDA Project – Wind Energy](https://github.com/fin81985/PFDA-Project) | Met Éireann wind data, unit conversion, missing data, and trends |
-| 2 (Sept) | Programming for Data Analytics | [PFDA Assignments](https://github.com/fin81985/PFDA-Assignments) | Bank holidays, email domains, Irish demographics, and weather data |
-| 2 (Sept) | Computer Infrastructure | [FAANG Stock Data Analysis](https://github.com/fin81985/computer-infrastructure) | Automated stock data pipeline, CSV and PNG outputs, and GitHub Actions |
-| 3 (Jan) | Applied Databases | [Conference Management System](https://github.com/fin81985/applied-databases-project) | Python CLI integrating MySQL and Neo4j |
-| 3 (Jan) | Web Services and Applications | [WSAA Project – Expense Tracker](https://github.com/fin81985/WSAA-project) | Flask REST API, SQLite, JavaScript Fetch API, and Chart.js |
-| 3 (Jan) | Web Services and Applications | [WSAA Coursework](https://github.com/fin81985/WSAA-coursework) | API consumption, JSON handling, and GitHub repository updates |
-| 4 (Sept) | Applied Statistics | [Statistics for Data Analytics](https://github.com/fin81985/applied-statistics) | Statistical simulation, hypothesis testing, and ANOVA |
-| 4 (Sept) | Machine Learning | *In progress* | Repository link to be added upon completion |
+| Semester | Module | Project | Key topics |
+|---|---|---|---|
+| 1 · Jan | Programming and Scripting | [Iris Dataset Analysis](https://github.com/fin81985/pands-project) | Data analysis, regression, visualization |
+| 1 · Jan | Programming and Scripting | [Weekly Tasks](https://github.com/fin81985/pands-weekly-tasks) | Python fundamentals, file handling, numerical methods |
+| 1 · Jan | Principles of Data Analytics | [Iris Dataset Analysis](https://github.com/fin81985/principles_of_data_analytics) | Distributions, correlations, regression |
+| 2 · Sept | Programming for Data Analytics | [Wind Energy Project](https://github.com/fin81985/PFDA-Project) | Met Éireann data, cleaning, trends |
+| 2 · Sept | Programming for Data Analytics | [PFDA Assignments](https://github.com/fin81985/PFDA-Assignments) | Data wrangling, demographics, weather |
+| 2 · Sept | Computer Infrastructure | [FAANG Stock Data Analysis](https://github.com/fin81985/computer-infrastructure) | Python automation, data pipelines, GitHub Actions |
+| 3 · Jan | Applied Databases | [Conference Management System](https://github.com/fin81985/applied-databases-project) | Python, MySQL, Neo4j |
+| 3 · Jan | Web Services and Applications | [Expense Tracker](https://github.com/fin81985/WSAA-project) | Flask, REST API, SQLite, JavaScript |
+| 3 · Jan | Web Services and Applications | [WSAA Coursework](https://github.com/fin81985/WSAA-coursework) | Web APIs, JSON, GitHub API |
+| 4 · Sept | Applied Statistics | [Statistics for Data Analytics](https://github.com/fin81985/applied-statistics) | Simulation, hypothesis testing, ANOVA |
+| 4 · Sept | Machine Learning | *In progress* | Project link to be added when complete |
 
-## Repository Synopses
+## Project highlights
 
-### Web Services and Applications — [WSAA Project: Expense Tracker](https://github.com/fin81985/WSAA-project)
+### Web Services and Applications
 
-A full-stack expense tracker built with Python, Flask, Flask-SQLAlchemy, and SQLite, with an HTML, CSS, and JavaScript frontend. The application provides REST endpoints for creating, retrieving, updating, and deleting expenses, and uses Chart.js to display spending by category. The repository includes setup instructions and a deployed version hosted on PythonAnywhere.
+#### [Expense Tracker](https://github.com/fin81985/WSAA-project)
 
-### Web Services and Applications — [WSAA Coursework](https://github.com/fin81985/WSAA-coursework)
+A full-stack expense tracking application built with Flask, Flask-SQLAlchemy, and SQLite. Its REST API supports expense management, while a JavaScript frontend uses Chart.js to show spending by category. The project also includes setup instructions and a PythonAnywhere deployment.
 
-A collection of Python scripts and a Jupyter notebook covering HTTP APIs, JSON handling, and GitHub automation. Projects include drawing a hand of cards through the Deck of Cards API, retrieving a Central Statistics Office dataset, and updating a repository using the GitHub API. The coursework documentation describes each task and its setup.
+#### [WSAA Coursework](https://github.com/fin81985/WSAA-coursework)
 
-### Computer Infrastructure — [FAANG Stock Data Analysis](https://github.com/fin81985/computer-infrastructure)
+Coursework exploring API use, JSON data, and GitHub automation. Projects include drawing a hand of cards with the Deck of Cards API, retrieving a Central Statistics Office dataset, and updating a repository through the GitHub API.
 
-An automated Python pipeline that retrieves hourly stock data for META, AAPL, AMZN, NFLX, and GOOG using `yfinance`. It structures the data with `pandas`, creates closing-price plots with `matplotlib`, and saves timestamped CSV and PNG outputs. GitHub Actions runs the workflow on a schedule and on repository pushes.
+### Computer Infrastructure
 
-### Applied Databases — [Conference Management System](https://github.com/fin81985/applied-databases-project)
+#### [FAANG Stock Data Analysis](https://github.com/fin81985/computer-infrastructure)
 
-A Python command-line application using MySQL and Neo4j to manage conference information, including speakers, sessions, rooms, attendees, and attendee connections. Features include attendee and session queries, adding attendees, creating graph connections, and searching attendees by full or partial name.
+An automated Python workflow that retrieves hourly data for META, AAPL, AMZN, NFLX, and GOOG using `yfinance`. It processes the data with `pandas`, creates visualizations with `matplotlib`, and saves timestamped CSV and PNG outputs. GitHub Actions runs the workflow on a schedule and on repository pushes.
 
-### Applied Statistics — [Statistics for Data Analytics](https://github.com/fin81985/applied-statistics)
+### Applied Databases
 
-A reproducible Jupyter Notebook study using NumPy, SciPy, Matplotlib, Pandas, and Statsmodels. It explores the Lady Tasting Tea problem, compares sample and population standard deviation, estimates Type II error rates, and compares one-way ANOVA with multiple pairwise t-tests. Fixed random seeds and labeled visualizations support reproducibility.
+#### [Conference Management System](https://github.com/fin81985/applied-databases-project)
 
-### Programming for Data Analytics — [PFDA Project: Wind Energy Data Analytics](https://github.com/fin81985/PFDA-Project)
+A Python command-line application combining MySQL and Neo4j to manage conference data, including speakers, sessions, rooms, attendees, and attendee connections. Features include database queries, attendee creation, graph connections, and partial-name search.
 
-An exploratory analysis of historical Met Éireann daily wind data from four Irish stations: Malin Head, Mace Head, Valentia Observatory, and Dublin Airport. The notebook combines station records, converts wind speeds from knots to metres per second, handles missing values, and explores seasonal patterns and long-term trends.
+### Applied Statistics
 
-### Programming for Data Analytics — [PFDA Assignments](https://github.com/fin81985/PFDA-Assignments)
+#### [Statistics for Data Analytics](https://github.com/fin81985/applied-statistics)
 
-A set of Python scripts and Jupyter Notebooks covering data wrangling, numerical computation, and visualization. Topics include UK and Northern Ireland bank holidays, email-domain distributions, Irish demographic data, and Met Éireann weather records.
+A reproducible Jupyter Notebook study using NumPy, SciPy, Pandas, Matplotlib, and Statsmodels. It covers the Lady Tasting Tea problem, sample versus population standard deviation, Type II error, and one-way ANOVA compared with pairwise t-tests.
 
-### Programming and Scripting — [Project 2025: Iris Dataset Analysis](https://github.com/fin81985/pands-project)
+### Programming for Data Analytics
 
-A Jupyter Notebook analysis of the 150-record UCI Iris dataset across the setosa, versicolor, and virginica species. It includes summary statistics, a linear regression trend line, and visualizations such as histograms, scatter plots, box plots, a correlation heatmap, pair plots, and violin plots.
+#### [Wind Energy Project](https://github.com/fin81985/PFDA-Project)
 
-### Programming and Scripting — [pands-weekly-tasks 2025](https://github.com/fin81985/pands-weekly-tasks)
+An analysis of historical daily wind data from four Met Éireann stations: Malin Head, Mace Head, Valentia Observatory, and Dublin Airport. The notebook combines station records, converts wind speeds from knots to metres per second, handles missing data, and explores seasonal patterns and long-term trends.
 
-Eight Python scripts covering control flow, string manipulation, file input and output, numerical methods, date handling, and data visualization. Tasks include Collatz sequence generation, Newton’s method for square roots, character-frequency counting, and plotting.
+#### [PFDA Assignments](https://github.com/fin81985/PFDA-Assignments)
 
-### Principles of Data Analytics — [Iris Dataset Analysis](https://github.com/fin81985/principles_of_data_analytics)
+A collection of Python scripts and notebooks covering bank holidays, email-domain distributions, Irish demographic data, and Met Éireann weather records.
 
-A Jupyter Notebook analysis of the Iris dataset, covering data inspection, distributions, correlations, linear regression, and pair plots.
+### Programming and Scripting
+
+#### [Iris Dataset Analysis](https://github.com/fin81985/pands-project)
+
+A Jupyter Notebook analysis of the 150-record UCI Iris dataset. It uses summary statistics and regression alongside visualizations including histograms, scatter plots, box plots, a correlation heatmap, pair plots, and violin plots.
+
+#### [Weekly Tasks](https://github.com/fin81985/pands-weekly-tasks)
+
+Eight Python scripts covering control flow, string manipulation, file input and output, numerical methods, dates, and visualization. Examples include Collatz sequences, Newton’s method for square roots, and character-frequency counting.
+
+### Principles of Data Analytics
+
+#### [Iris Dataset Analysis](https://github.com/fin81985/principles_of_data_analytics)
+
+A Jupyter Notebook exploring the Iris dataset through data inspection, distributions, correlations, linear regression, and pair plots.
 
 ---
 
-*This portfolio covers completed taught-module repositories. The Machine Learning project is in progress and will be added when complete.*
+*The Machine Learning project will be added to this portfolio upon completion.*
